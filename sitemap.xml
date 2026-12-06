@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://cigarscope-japan.github.io/en/news/the-american-perfecto.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/the-american-perfecto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/the-american-perfecto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/the-american-perfecto.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/news/the-american-perfecto.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/the-american-perfecto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/the-american-perfecto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/the-american-perfecto.html"/>
+  </url>
+  <url>
     <loc>https://cigarscope-japan.github.io/en/news/boveda-humidor-100-count.html</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/boveda-humidor-100-count.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/boveda-humidor-100-count.html"/>
