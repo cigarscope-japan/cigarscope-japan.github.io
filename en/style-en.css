@@ -35,7 +35,7 @@ main{display:block;max-width:1200px;margin:0 auto;padding:44px 24px 10px}
 .site-header{background:var(--bg);color:var(--ivory)}
 .header-inner{max-width:1200px;margin:0 auto;padding:26px 24px 20px;display:flex;align-items:center;gap:26px}
 .logo-plate{background:#fff;padding:7px 12px 3px;border-radius:2px;flex:none}
-.logo-plate img{display:block;height:56px;width:auto}
+.logo-plate img{display:block;height:56px;width:auto;aspect-ratio:3/2}
 .masthead{flex:1;min-width:0}
 .wordmark{font-family:var(--serif);font-weight:600;font-size:37px;letter-spacing:.05em;line-height:1;color:var(--ivory);margin:0;white-space:nowrap}
 .tagline{font-size:10.5px;letter-spacing:.24em;color:var(--gold);margin:7px 0 0;font-weight:600}
