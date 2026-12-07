@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://cigarscope-japan.github.io/en/news/bolivar-aniversario.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/bolivar-aniversario.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/bolivar-aniversario.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/bolivar-aniversario.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/news/bolivar-aniversario.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/bolivar-aniversario.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/bolivar-aniversario.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/bolivar-aniversario.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/news/gurkha-tres-decadas.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/gurkha-tres-decadas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/gurkha-tres-decadas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/gurkha-tres-decadas.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/news/gurkha-tres-decadas.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/gurkha-tres-decadas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/gurkha-tres-decadas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/gurkha-tres-decadas.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/news/los-santos-foundation-gala.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/los-santos-foundation-gala.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/los-santos-foundation-gala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/los-santos-foundation-gala.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/news/los-santos-foundation-gala.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/los-santos-foundation-gala.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/los-santos-foundation-gala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/los-santos-foundation-gala.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/news/rocky-patel-americas-250th.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/rocky-patel-americas-250th.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/rocky-patel-americas-250th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/rocky-patel-americas-250th.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/news/rocky-patel-americas-250th.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/rocky-patel-americas-250th.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/rocky-patel-americas-250th.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/rocky-patel-americas-250th.html"/>
+  </url>
+  <url>
     <loc>https://cigarscope-japan.github.io/en/news/the-american-perfecto.html</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/the-american-perfecto.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/the-american-perfecto.html"/>
@@ -3548,6 +3596,15 @@
   </url>
   <url>
     <loc>https://cigarscope-japan.github.io/en/brands/toscano.html</loc>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/brands/rocky-patel.html</loc>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/brands/gurkha.html</loc>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/brands/los-santos-foundation.html</loc>
   </url>
   <url>
     <loc>https://cigarscope-japan.github.io/en/brands/</loc>
