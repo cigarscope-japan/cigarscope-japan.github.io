@@ -395,7 +395,7 @@ main { display: block; }
   padding: 8px 14px 4px;
   margin-bottom: 14px;
 }
-.footer-logo-plate img { display: block; width: 210px; height: auto; }
+.footer-logo-plate img { display: block; width: 210px; height: auto; aspect-ratio: 3 / 2; }
 .footer-tag {
   font-family: var(--serif);
   font-size: 0.74rem;

@@ -159,7 +159,7 @@ main{display:block;max-width:1200px;margin:0 auto;padding:44px 24px 10px}
 
 /* ---------- footer ---------- */
 .site-footer{background:var(--bg);color:var(--ivory);margin-top:90px;padding:46px 24px 36px;text-align:center}
-.footer-logo{height:74px;width:auto;background:#fff;padding:6px 10px 2px;border-radius:2px}
+.footer-logo{height:74px;width:auto;aspect-ratio:3/2;background:#fff;padding:6px 10px 2px;border-radius:2px}
 .footer-brand{font-family:var(--serif);font-weight:600;font-size:27px;letter-spacing:.06em;margin:16px 0 0}
 .footer-tagline{font-size:10px;letter-spacing:.22em;color:var(--gold);margin:6px 0 0;font-weight:600}
 .footer-nav ul{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin:24px 0 6px;padding:0;list-style:none;font-size:12px;letter-spacing:.12em;font-weight:600}
