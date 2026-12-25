@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://cigarscope-japan.github.io/en/news/fuente-don-carlos-90-anos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/fuente-don-carlos-90-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/fuente-don-carlos-90-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/fuente-don-carlos-90-anos.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/news/fuente-don-carlos-90-anos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/fuente-don-carlos-90-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/fuente-don-carlos-90-anos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/fuente-don-carlos-90-anos.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/news/martello-ortolan.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/martello-ortolan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/martello-ortolan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/martello-ortolan.html"/>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/news/martello-ortolan.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/martello-ortolan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/martello-ortolan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cigarscope-japan.github.io/en/news/martello-ortolan.html"/>
+  </url>
+  <url>
     <loc>https://cigarscope-japan.github.io/en/news/afidano-dupont-f8.html</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://cigarscope-japan.github.io/news/afidano-dupont-f8.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://cigarscope-japan.github.io/en/news/afidano-dupont-f8.html"/>
@@ -4817,6 +4841,9 @@
   </url>
   <url>
     <loc>https://cigarscope-japan.github.io/en/brands/afidano.html</loc>
+  </url>
+  <url>
+    <loc>https://cigarscope-japan.github.io/en/brands/martello.html</loc>
   </url>
   <url>
     <loc>https://cigarscope-japan.github.io/en/brands/</loc>
