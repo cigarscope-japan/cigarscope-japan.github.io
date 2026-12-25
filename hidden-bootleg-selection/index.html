@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OFFICIAL BOOTLEG SELECTION ― 「ブエルタ・アバホ葉100%」の検証 | CigarScope Japan</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="KAGAYA × AUN Smoke の日本限定シガー OFFICIAL BOOTLEG SELECTION。「ブエルタ・アバホのキューバ産タバコ葉100%」という主張を、貿易統計と一次資料で検証した調査報告。">
+<link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/cigarscope-mascot-512.png">
+<link rel="stylesheet" href="../style.css">
+
+<style>
+/* このページは大判表示（老眼の読者向け）：本文19pt、見出しも大きく、行間ゆったり */
+body { font-size: 19pt; line-height: 1.9; }
+/* 黒枠タイトルは中央寄せ（鉄則・2026-11-11）。style.css の h2.feature-band には触れず、このページ内でのみ上書きする */
+h2.feature-band { text-align: center; font-size: 30px; line-height: 1.5; padding: 16px 12px; }
+h2 .nb, h4 .nb { white-space: normal; }
+h1 { font-size: 34px; }
+h4 { font-size: 26px; margin: 30px 0 8px; }
+.series-band { font-size: 22px; }
+.subtitle { font-size: 22px; line-height: 1.6; }
+.masthead .date { font-size: 19px; }
+/* 表：横幅の狭い画面でも読めるよう、横スクロール枠に入れる */
+.tscroll { overflow-x: auto; margin: 12px 0; }
+.roletable { font-size: 16.5pt; min-width: 560px; }
+.roletable th { white-space: normal; }
+.roletable td.num { text-align: right; white-space: nowrap; }
+/* 証拠スクリーンショット（縦長）は幅を絞って表示。タップでライトボックス拡大 */
+img.portrait { width: 430px; max-width: 88%; }
+.caption { font-size: 15pt; line-height: 1.7; }
+/* 結論ボックス：バーガンディの太枠＋クリーム地 */
+.concl { border: 4px solid var(--burgundy); background: #fdf6e8; padding: 8px 20px 14px; margin: 20px 0; }
+.concl .ct { font-size: 23px; font-weight: bold; color: var(--burgundy); letter-spacing: 0.06em; border-bottom: 2px solid var(--burgundy); padding-bottom: 5px; margin-bottom: 10px; }
+.concl ol { margin: 6px 0 2px; padding-left: 1.4em; }
+.concl li { margin-bottom: 8px; }
+/* 曖昧なまま置く留保ボックス：破線枠（Space版の追加ブロックと同趣旨） */
+.notebox { border: 2px dashed #8a6d2f; background: #fffdf6; padding: 10px 20px 14px; margin: 18px 0; }
+.notebox .nt { font-size: 22px; font-weight: bold; color: #8a6d2f; border-bottom: 2px solid #c98a2e; padding-bottom: 4px; margin-bottom: 8px; }
+/* 青枠の検証ボックス */
+.kensho { border: 3px solid #1e3a5f; background: #f4f7fb; padding: 10px 20px 14px; margin: 18px 0; }
+.kensho .kt { font-size: 22px; font-weight: bold; color: #1e3a5f; letter-spacing: 0.06em; border-bottom: 2px solid #1e3a5f; padding-bottom: 4px; margin-bottom: 8px; }
+/* 裏話ボックス統一仕様（2026-11-09確定）：全面帯見出し＋金の太罫＋6px二重罫＋一段濃いクリーム地 */
+.urabanashi.deco { border: 6px double var(--burgundy); background: #f8ecd2; padding: 0 20px 14px; }
+.urabanashi.deco .ut { background: var(--burgundy); color: var(--gold-light); border-bottom: 3px solid var(--gold); margin: 0 -20px 10px; padding: 10px 20px 8px; font-size: 22px; font-weight: bold; }
+.urabanashi.deco .ut::before { content: "◆ "; color: var(--gold); }
+/* 目次 */
+.toc { background: #fbf6ea; border: 1px solid #d9c48a; border-radius: 6px; padding: 12px 20px 14px; margin: 18px 0; }
+.toc .tt { font-size: 21px; font-weight: bold; color: #7a1f1f; margin-bottom: 6px; }
+.toc ol { margin: 4px 0 2px; padding-left: 1.4em; }
+.toc li { margin-bottom: 4px; }
+.toc a { color: #7a1f1f; }
+/* 出典・注記は一段小さく */
+.srcnote { font-size: 15pt; color: #6b6252; line-height: 1.7; }
+blockquote { background: #fbf6ea; border-left: 8px solid var(--gold); margin: 14px 0; padding: 12px 18px; }
+blockquote p { margin: 4px 0; }
+main img { cursor: zoom-in; }
+/* 写真ライトボックス（2026-11-12 カズ指示で標準仕様化）：記事内の写真はタップでポップアップ拡大 */
+#lightbox { position: fixed; inset: 0; background: rgba(12,9,7,0.95); z-index: 9999; display: none; align-items: center; justify-content: center; flex-direction: column; padding: 20px 14px; box-sizing: border-box; }
+#lightbox.open { display: flex; }
+#lightbox img { max-width: 100%; max-height: 76vh; object-fit: contain; box-shadow: 0 6px 34px rgba(0,0,0,0.65); cursor: zoom-out; }
+#lightbox .lb-cap { color: #f3e9d2; font-size: 17px; line-height: 1.55; margin-top: 14px; max-width: 660px; max-height: 18vh; overflow-y: auto; }
+#lightbox .lb-close { position: absolute; top: 8px; right: 10px; color: #fff; font-size: 2.1rem; background: none; border: none; cursor: pointer; line-height: 1; padding: 10px 12px; }
+</style>
+</head><body>
+<header class="site-header">
+<div class="site-header-inner">
+<a class="site-name" href="../index.html">CigarScope Japan</a>
+<div class="site-sub">編集長の深掘りシリーズ</div>
+</div>
+</header>
+<main class="column">
+<div class="masthead"><div class="kicker">WORLD CIGAR NEWS — INVESTIGATION</div>
+<h1>世界の葉巻ニュース 調査報告</h1>
+<div class="date">2026年12月25日（金）調査</div></div>
+
+<div class="series-band">限定公開・調査報告</div>
+<h2 class="feature-band">OFFICIAL BOOTLEG SELECTION<br>― 「ブエルタ・アバホ葉100%」の検証 ―</h2>
+<div class="subtitle">KAGAYA × AUN Smoke の日本限定シガーを、貿易統計と一次資料で追う</div>
+<div class="feature-box">
+<p>2026年12月25日、新宿の喫煙具専門店KAGAYAさんがXで発表した日本限定シガー「OFFICIAL BOOTLEG SELECTION」。うたい文句は「ブエルタ・アバホのキューバ産タバコ葉100%」です。ところが日本の財務省の小売定価認可では、製造国はホンジュラスとされています。キューバの葉がホンジュラスで巻かれることはあるのか。ブエルタ・アバホの葉が、島の外に出ることはあるのか。本報告は、貿易統計と一次資料でその主張を検証した記録です。</p>
+<p>このページは限定公開です。検索エンジンにも、サイト内の一覧・検索にも載りません。URLを知る方のみがご覧いただけます。</p>
+</div>
+
+<div class="concl"><div class="ct">結論 ― 要約</div>
+<ol>
+<li><strong>製品は実在し、財務省に認可済みです。</strong>2026年9月30日認可、製造国はホンジュラス、4サイズ。認可された定価は販売価格とぴったり一致します。</li>
+<li><strong>「100%ブエルタ・アバホ葉」という文言の出所は、KAGAYAさん自身のX投稿</strong>（2026年12月25日）です。製造者や輸入者の発言ではありません。</li>
+<li><strong>キューバ産の生葉がドミニカ共和国・ニカラグアへ合法的に届くことは、公式貿易統計で裏付けられます。</strong>しかしホンジュラスへの直接の流入は、近年の公式統計には見当たりません。</li>
+<li><strong>ブエルタ・アバホ葉が島外で巻かれたと文書で確認できるのは、1962年の禁輸前と、禁輸前の在庫を使い切った1975年頃までの2件のみ。</strong>現代の事例はありません。</li>
+<li><strong>製造工場は特定できていません。</strong>結論として「100%ブエルタ・アバホ葉のホンジュラス製」という主張は、現時点の証拠ではきわめて疑わしく、未検証の販売者主張として扱うべきです。</li>
+</ol>
+</div>
+
+<div class="toc"><div class="tt">目次</div>
+<ol>
+<li><a href="#sec1">一、製品 ― 4サイズと財務省認可</a></li>
+<li><a href="#sec2">二、「100%」の出所は販売者のX投稿</a></li>
+<li><a href="#sec3">三、キューバの葉は、合法的に国外へ出ている</a></li>
+<li><a href="#sec4">四、ホンジュラスへの直接の流れは、統計にはない</a></li>
+<li><a href="#sec5">五、ブエルタ・アバホという言葉が、主張をさらに疑わしくする</a></li>
+<li><a href="#sec6">六、「キューバ種」と「キューバ産」は別物</a></li>
+<li><a href="#sec7">七、島外でブエルタ・アバホ葉が使われたのは、半世紀以上前だけ</a></li>
+<li><a href="#sec8">八、製造工場は特定できていない</a></li>
+<li><a href="#sec9">九、葉を管理するのは国家</a></li>
+<li><a href="#sec10">十、本当なら、何が出てくるはずか</a></li>
+<li><a href="#sec11">十一、結論 ― 未検証の販売者主張として扱う</a></li>
+<li><a href="#sec12">十二、確認できなかったこと</a></li>
+<li><a href="#sec13">十三、出典</a></li>
+</ol>
+</div>
+
+<h4 id="sec1">◆ 一、製品 ― 4サイズと財務省認可</h4>
+<p>OFFICIAL BOOTLEG SELECTION は、KAGAYAさん（新宿）とAUN Smokeさん（横須賀・福岡天神）のオリジナルシガーで、全国でもこの4店舗からしか買えない限定品とされています。サイズは4種類だけです。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>ビトーラ</th><th>長さ</th><th>リングゲージ</th><th class="num">小売定価（税込）</th></tr>
+<tr><td class="brand">ロンズデール</td><td>170mm</td><td>RG43（16.95mm）</td><td class="num">¥7,300</td></tr>
+<tr class="alt"><td class="brand">トルペド</td><td>156mm</td><td>RG52（20.49mm）</td><td class="num">¥7,600</td></tr>
+<tr><td class="brand">ランセロ</td><td>192mm</td><td>RG38（14.98mm）</td><td class="num">¥8,300</td></tr>
+<tr class="alt"><td class="brand">ダブルコロナ</td><td>194mm</td><td>RG49（19.45mm）</td><td class="num">¥8,600</td></tr>
+</table></div>
+<p class="srcnote">長さ・リングゲージ・価格は AUN Smoke さんの商品ページの表記による。確認時（2026年12月25日）の在庫は各5でした。</p>
+<p>AUN Smoke さんの商品説明は、4品目に共通してこう書かれています。</p>
+<blockquote><p>「Kagaya×AUN Smokeのオリジナルシガー。全国でもこの4店舗からしか買えない非常にレアな一品です。産地の詳細は不明の幻の葉巻。キューバシガーの代用としても吸えるもしくはキューバシガー以上の葉巻かもしれません。吸った人にだけわかる満足度、完成度の高い葉巻となっております。是非一度なんの情報も入れず吸ってみて下さい。」</p></blockquote>
+<p>ここで注目したいのは、AUN Smoke さんの説明は「産地の詳細は不明」と書いていることです。原産国、工場、ラッパー／バインダー／フィラーの内訳、箱入り数、輸入業者名、発売日の記載はありません。トルペドのリング（シガーの帯）の画像には「EXCLUSIVE JAPAN」と読める文字があります（画像のみの表示で、本文に記載はありません）。</p>
+<img class="portrait" src="img/evidence-aun-listing.jpg" alt="AUN Smoke の商品一覧。OFFICIAL BOOTLEG SELECTION の4サイズと価格が並ぶ">
+<div class="caption">写真：AUN Smoke さんの商品一覧（スクリーンショット）。4サイズと価格が並ぶ。販売ページの表示をそのまま記録したものです</div>
+<div class="kensho"><div class="kt">財務省の認可 ― 製造国はホンジュラス</div>
+<p>日本の財務省「製造たばこの小売定価の認可」（令和8年9月30日認可）には、この製品が4品目とも掲載されています。区分は「葉巻たばこ」、製造国（地）は<strong>ホンジュラス</strong>。定価は上の表の通りで、販売価格とぴったり一致します（値引きなしの定価販売です）。</p>
+<p>ただしこの認可PDFは価格表のみで、申請者（輸入業者）名の記載はありません。2026年10〜12月の認可・変更認可PDF（27本）には BOOTLEG の記載がなく、価格改定もありません。なお、財務省の認可は製造国と小売価格だけを示すもので、葉の原産地を検証するものではありません。認可の存在は「100%ブエルタ・アバホ葉」という主張の裏付けにはなりません。</p>
+</div>
+<p class="srcnote">余談ですが、AUN Smoke さんの商品ID 3087 はサイト側のエラー（Fatal error: メモリ枯渇）で表示できませんでした。欠番なのか、5品目なのかは不明です。</p>
+
+<h4 id="sec2">◆ 二、「100%」の出所は販売者のX投稿</h4>
+<p>「ブエルタ・アバホのキューバ産タバコ葉100%」という文言は、どこから出たのでしょうか。調べた結果、その出所はKAGAYAさん自身のX投稿でした。2026年12月25日13時25分（日本時間）の投稿です。</p>
+<blockquote><p>New Arrivals OFFICIAL BOOTLEG SELECTION EXCLUSIVE JAPAN KAGAYA x AUN SMOKE ブエルタ・アバホのキューバ産タバコ葉100%シガーをKAGAYAとAUN SMOKEで限定販売‼︎ これってキューバシガーのブート盤みたいじゃない？という事でオフィシャル ブートレグ セレクションと命名‼︎ #新宿kagaya #cigar</p></blockquote>
+<p>投稿：<a href="https://x.com/kagaya_smokeweb/status/2136317493715316924">https://x.com/kagaya_smokeweb/status/2136317493715316924</a>（@kagaya_smokeweb）</p>
+<p>KAGAYAさんは東京都新宿区新宿3-17-7の紀伊国屋ビル1階にある喫煙具専門店で、創業は1962年4月20日。シガー、パイプ、煙管、手巻き、ライター、コーヒー、ウイスキー、ヴィンテージ雑貨などを扱います。名称の由来は、投稿の通り「キューバシガーのブート盤みたい」――ブートレッグ・レコード（非公式盤）のもじりです。</p>
+<img class="portrait" src="img/evidence-kagaya-x.jpg" alt="KAGAYA のX投稿。「ブエルタ・アバホのキューバ産タバコ葉100%シガー」と書かれている">
+<div class="caption">写真：KAGAYAさんのX投稿（スクリーンショット、2026年12月25日）。「ブエルタ・アバホのキューバ産タバコ葉100%シガー」との文言がここにあります</div>
+<p>ここで区別しておきたいのは、<strong>この文言は製造者や輸入者の発言ではなく、販売店（KAGAYAさん）の告知だ</strong>ということです。原産地証明書、収穫年、農園名、葉の部位、輸出許可、輸入通関資料といった裏付けは、どこにも公開されていません。</p>
+<p>なお、KAGAYAさんの公式通販サイトで「BOOTLEG」を検索しても、2026年12月25日時点では0件でした。店頭での取扱いや、掲載の遅れの可能性は否定できません。一方、AUN Smoke さんの公式サイトには商品ページがあり、4品目が掲載されています（2026年12月25日、商品ページを直接確認）。同サイトは JavaScript を多用するため、検索エンジンや単純なテキスト取得では商品情報が見えにくい構造です。</p>
+<div class="notebox"><div class="nt">販売者どうしの説明が食い違っている</div>
+<p>AUN Smoke さんの商品説明は「産地の詳細は不明の幻の葉巻」と書く一方で、KAGAYAさんのX投稿は「ブエルタ・アバホのキューバ産タバコ葉100%」と断言しています。同じ製品について、販売者どうしの説明が食い違っていること自体が、この主張の確かさを疑わせます。</p></div>
+
+<h4 id="sec3">◆ 三、キューバの葉は、合法的に国外へ出ている</h4>
+<p>まず大前提として、キューバで収穫された葉そのものが国外に出ていることは事実です。キューバの葉は国家が管理する正規の輸出ルートで、ドミニカ共和国やニカラグアにも届いています。公式の貿易統計（UN Comtrade／WITS）がそれを示しています。</p>
+<p>HSコードとは、貿易統計の品目分類です。<strong>240110</strong>は「茎を除いていない葉」、<strong>240120</strong>は「茎を除いた葉」、<strong>240130</strong>は「タバコくず」、<strong>240210</strong>は「葉巻」です。ただしHS統計は、葉の産地（ブエルタ・アバホかどうか）も、用途（プレミアム手巻き葉巻用か、機械巻きシガリロ用か、紙巻き用か）も記録しません。この限界が、今回の検証の核心です。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>年・HSコード</th><th>流れ</th><th class="num">数量</th><th class="num">金額</th></tr>
+<tr><td class="brand">2022・240110</td><td>キューバ → 世界</td><td class="num">1,242,210kg</td><td class="num">$9,602,470</td></tr>
+<tr class="alt"><td class="brand">2022・240110</td><td>キューバ → ドミニカ共和国</td><td class="num">226,947kg</td><td class="num">$2,739,900</td></tr>
+<tr><td class="brand">2022・240110</td><td>キューバ → ニカラグア</td><td class="num">28,731kg</td><td class="num">$354,430</td></tr>
+<tr class="alt"><td class="brand">2022・240110</td><td>キューバ → フィリピン</td><td class="num">261,947kg</td><td class="num">$3,741,240</td></tr>
+<tr><td class="brand">2022・240110</td><td>キューバ → ドイツ</td><td class="num">306,744kg</td><td class="num">$1,562,210</td></tr>
+<tr class="alt"><td class="brand">2021・240110</td><td>キューバ → ドミニカ共和国</td><td class="num">123,376kg</td><td class="num">$959,610</td></tr>
+<tr><td class="brand">2021・240110</td><td>キューバ → ニカラグア</td><td class="num">70,481kg</td><td class="num">$870,140</td></tr>
+<tr class="alt"><td class="brand">2021・240110</td><td>キューバ → 世界</td><td class="num">1,146,240kg</td><td class="num">$9,518,660</td></tr>
+</table></div>
+<p class="srcnote">出典：WITS／UN Comtrade（キューバ報告）。ドミニカ共和国とニカラグアへの流れは2021〜2023年の複数年で確認でき、単年の偶然ではありません。</p>
+<p>さらに重要なのが、<strong>HS 240120（茎を除いた葉）のミラー統計</strong>です。キューバ自身の報告は2022年で止まっていますが、相手国の報告（ミラー統計）を見ると、もっと大きな流れが見えてきます。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>年・HSコード</th><th>流れ（相手国報告）</th><th class="num">数量</th><th class="num">金額</th></tr>
+<tr><td class="brand">2023・240120</td><td>キューバ → ドミニカ共和国</td><td class="num">313,989kg</td><td class="num">$4,204,010</td></tr>
+<tr class="alt"><td class="brand">2023・240120</td><td>キューバ → ニカラグア</td><td class="num">28,717kg</td><td class="num">$490,530</td></tr>
+<tr><td class="brand">2024・240120</td><td>キューバ → ドミニカ共和国</td><td class="num">199,090kg</td><td class="num">$2,503,670</td></tr>
+<tr class="alt"><td class="brand">2024・240120</td><td>キューバ → ニカラグア</td><td class="num">―（全10パートナーにキューバなし）</td><td class="num">―</td></tr>
+</table></div>
+<p>ここには統計の読み方の注意点があります。キューバ自身の240120報告は、2022年はドミニカ向けわずか$0.59K／12kgと、ほぼゼロに見えます。240110で約960万ドルを輸出する国の姿と整合しません。キューバ報告の240120が実質計上されていないか、分類が240110側に寄っている可能性があり、<strong>輸入者側の報告（ミラー統計）を優先すべき</strong>です。輸出者報告ビューだけを見て「ゼロ」と断定してはなりません。</p>
+<p>ただし、用途は統計からは分かりません。ドミニカ共和国・ニカラグアの工場がこの葉を高級手巻き葉巻に使っているという証拠は、統計にはありません。ドミニカ共和国のキューバ葉輸入は、同国の240120輸入全体（2023年は約795万kg）の約4%（数量ベース）にすぎず、金額・数量は両国が米国・エクアドル・フィリピンなどから輸入する葉に比べれば小さいものです。</p>
+<p class="srcnote">参考までに、2015〜2020年のキューバの240110輸出総額は二次統計（Yugalinks）によれば2015年$4.5M、2016年$4.4M、2017年$6.0M、2018年$4.2M、2019年$5.5M、2020年$4.0Mです。ただし同統計はWITSのキューバ報告と2021〜22年で食い違うため、傾向の参考値として扱います。</p>
+
+<h4 id="sec4">◆ 四、ホンジュラスへの直接の流れは、統計にはない</h4>
+<p>ではホンジュラスはどうでしょうか。結論から言えば、<strong>ホンジュラスへのキューバ産生葉の直接輸入は、近年の公式統計には見当たりません。</strong></p>
+<p>ホンジュラスの2024年の HS 240110 輸入は総量189,312kg・約334万ドルで、相手はドミニカ共和国（41,700kg）、エクアドル、メキシコ、コロンビア、「不特定」（11,765kg）、ニカラグア、インドネシア、ブラジル、パラグアイ。キューバはリストにありません。ホンジュラスのキューバからのタバコ類輸入総額も、2024年はわずか約9,800ドルで、その内訳は葉巻・シガリロ・シガレット類とされ、生葉（2401）は2014年の約1.1万ドルが最後の記録とされています。HS 240120 でも、2024年のホンジュラス向け輸出（輸出者報告、全10カ国）にキューバはありません。</p>
+<p>ただし、間接的な流れは貿易構造上は存在します。ホンジュラスはドミニカ共和国から葉を輸入しており（2024年は240110で41,700kg、240120で$1,518,640）、ニカラグアからも大量の葉を輸入しています（2024年の240120で$7,651,360／430,336kg）。キューバ葉がドミニカ共和国やニカラグアで一度加工・ブレンドされた後にホンジュラスへ再輸出される経路は、物流上は否定できません。しかしHS統計では再輸出品の原産地は中継国として記録されるため、<strong>キューバ原産葉がホンジュラス製シガーに入ったかどうかは、統計からは立証も否定もできません。</strong>そして仮に混入していたとしても、「100%ブエルタ・アバホ」とは両立しません。</p>
+<p>なお、ホンジュラスの2024年240110輸入には「Unspecified（仕向地・原産地不詳）」$392,760／11,765kgが存在し、この中にキューバ原産が紛れていないかは統計上判別不能です。この留保は残しておきます。</p>
+<div class="notebox" id="unofficial"><div class="nt">注 ― 迂回ルートは否定できない（ただし証明もできない）</div>
+<p>ホンジュラスへの直接のルートは見当たりませんが、他国を経た二次流通・迂回ルートまでは否定できません。仮にそうした葉があったとしても、それがブエルタ・アバホ産かどうかは、証明も反証もできません。なお、製品名の「BOOTLEG（ブートレグ）」は、本来「非公式に流通するもの」を指す言葉でもあります。――以上の点は、いずれも断定ではなく、可能性としての留保です。</p></div>
+
+<h4 id="sec5">◆ 五、ブエルタ・アバホという言葉が、主張をさらに疑わしくする</h4>
+<p>「キューバ葉が地域に流通する」こと自体は真実です。しかし「ブエルタ・アバホ葉」となると、話はさらに一段厳しくなります。ブエルタ・アバホは、ハバノスのための最上級葉の産地だからです。</p>
+<p>ハバノスS.A.の公式サイトによれば、ブエルタ・アバホは「世界最高の葉巻タバコ栽培地」であり、「ハバノスの主要な供給源」で、「ラッパー、フィラー、バインダーのすべての種類の葉を栽培する唯一の地域」です。<strong>「長期フィラー用ハバノスのフィラーとバインダーはすべてこの特権的な地域から来る」</strong>とされます。さらにブエルタ・アバホの中でも、ハバノス用葉を栽培できる「ベガ・デ・プリメラ」（一級畑）の地位を持つのは、土地の4分の1未満です。つまり「ブエルタ・アバホ葉」と言っても、その最上級部分はさらに狭いのです。</p>
+<p>そして輸出される生葉は、公式の説明では「ハバノス規格に合わない葉、余剰葉」が中心です。2019年8月のグランマ紙（キューバ共産党公式紙）によれば、ピナール・デル・リオに輸出用タバコ加工センターが新設された理由は「シガー産業に適さない余剰タバコが倉庫に蓄積したため」で、加工されるのは紙巻き用の断片化した葉でした。ブエルタ・アバホ産であっても、輸出に回るのは「ブエルタ・アバホの名に値しない等級」の葉である可能性が高いのです。<strong>「100%ブエルタ・アバホ」と「最上級葉」は同義ではありません</strong>が、販売側の主張は通常、後者を暗示します。</p>
+<p>供給も逼迫しています。ハリケーン・イアンでピナール・デル・リオの乾燥小屋の約90%が損傷し、2022〜23年作の作付は過去最低の5,150ヘクタールに落ち込み、2025〜26年作も目標14,623ヘクタールに対し11,426ヘクタールにとどまりました。キューバの葉巻輸出は2018年の9,390万本から2024年には約5,000万本に半減しています。ハバノスS.A.の2024年の売上は過去最高の約8億2,700万ドル（前年比+16%）ですが、これは本数減・価格上昇によるもので、葉の供給余力があることを意味しません。最上級葉が余って国外の小規模工場に回る状況ではないのです。</p>
+<p>ブランド面でも、ブエルタ・アバホ葉はハバノスの最上位ブランドの専有物に近くなっています。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>銘柄</th><th>ブエルタ・アバホ葉の使われ方</th></tr>
+<tr><td class="brand">コイーバ</td><td>最も文書が厚い。「サン・フアン・イ・マルティネスとサン・ルイスの最良のベガからの『選抜中の選抜』」。セコとリヘロの2種のフィラー葉が樽での第三発酵を受ける唯一の銘柄。ベイーケには希少なメディオ・ティエンポ（頂部の小葉）。ラッパー・フィラー・バインダーすべてがブエルタ・アバホ産とされる。【確実】</td></tr>
+<tr class="alt"><td class="brand">トリニダード</td><td>エル・ラギィート工場製。「ブエルタ・アバホ地域からの選抜されたタバコの非常に特異な混合」と公式にされる。1969年に外交贈答用として誕生、1998年に一般販売開始。【確実】</td></tr>
+<tr><td class="brand">H.アップマン</td><td>「ブエルタ・アバホ産の葉で作られた、すべて手巻き・長期フィラーの葉巻」と公式にされる。【確実】</td></tr>
+<tr class="alt"><td class="brand">サン・クリストバル</td><td>「ブエルタ・アバホ地域の葉で作られた」4サイズのレンジと公式にされる。1999年発売。【確実】</td></tr>
+<tr><td class="brand">モンテクリスト</td><td>長期フィラーのフィラー・バインダーはブエルタ・アバホ産（一般則）。モンテクリスト・エドムンド・レゼルバ・コセチャ2018は「100%ブエルタ・アバホ、2018年収穫」と販売店で表示される（5,000箱限定）。【有力】</td></tr>
+<tr class="alt"><td class="brand">パルタガス</td><td>長期フィラーのフィラー・バインダーはブエルタ・アバホ産（一般則）。パルタガス・セリエD No.4 レゼルバ（2000年収穫葉）はハバノス公式のレゼルバ制度の例。【有力】</td></tr>
+<tr><td class="brand">ボリバ</td><td>ボリバ・ベリコソス・フィノス・レゼルバ・コセチャ2016は「100%ブエルタ・アバホ、ピナール・デル・リオ産、2016年収穫葉を3年以上熟成」と販売店で表示される（5,000箱限定）。【有力・販売店表示】</td></tr>
+<tr class="alt"><td class="brand">ロメオ・イ・フリエータ</td><td>長期フィラーのフィラー・バインダーはブエルタ・アバホ産（一般則）。ロメオ・イ・フリエータ・グラン・レゼルバ・ワイド・チャーチル・コセチャ2009は、2009年収穫のブエルタ・アバホ葉から選抜され、5年熟成された。【確実】</td></tr>
+<tr><td class="brand">オヨ・デ・モンテレイ</td><td>銘柄名自体がサン・フアン・イ・マルティネスの「オヨ・デ・モンテレイ農園」（ベガ・デ・プリメラ）に由来する。長期フィラーのフィラー・バインダーはブエルタ・アバホ産。【有力】</td></tr>
+<tr class="alt"><td class="brand">パンチ</td><td>長期フィラーのフィラー・バインダーはブエルタ・アバホ産（一般則）。機械巻きのパンチ・ミニは販売店で「100%ブエルタ・アバホ」と表示される。【有力】</td></tr>
+<tr><td class="brand">グアンタナメラ</td><td>2002年発売のマイルド・ブランドで、「ブエルタ・アバホ産タバコで作られた」と報じられた（2007年報道の断片）。【単一情報源・弱い】</td></tr>
+<tr class="alt"><td class="brand">ホセ・L・ピエドラ</td><td><strong>例外。</strong>レメディオス産葉を使うとハバノス公式にされる。ブエルタ・アバホ葉ではない。【確実】</td></tr>
+<tr><td class="brand">レゼルバ／グラン・レゼルバ制度</td><td>レゼルバは全葉を3年以上、グラン・レゼルバは5年以上熟成させたもので、「ブエルタ・アバホから特別に選抜された葉」が使われると公式にされる。【確実】</td></tr>
+</table></div>
+<p>重要な留保があります。ハバノスは銘柄ごとの完全なブレンドを公表しないため、上の表は「ハバノスが公式に言及した範囲」を示すものであって、各銘柄の各ビトーラが100%ブエルタ・アバホ葉であることを証明するものではありません。ラッパーについてはパルティド産が使われる場合があり、ショートフィラー銘柄ではセミ・ブエルタ産が使われます。<strong>「100%ブエルタ・アバホ」という表示は、ハバノスでもレゼルバ等の限定品や機械巻きシガリロ（ミニ）で使われる特別な表示であり、通常のハバノスでは使われません。</strong></p>
+<p>そして、キューバ国外の製品で「実際にブエルタ・アバホで栽培された葉」を謳う信頼できる現代の製品は、今回の調査では <strong>OFFICIAL BOOTLEG SELECTION 以外に1件も見つかりませんでした</strong>。「100%ブエルタ・アバホ」を謳う検索結果はすべてキューバ製（パンチ・ミニ、ロメオ・イ・フリエータ・ミニ、コイーバ・ミニ、モンテクリスト・エドムンド・レゼルバ2018、ボリバ・ベリコソス・フィノス・レゼルバ2016等）でした。同名の非キューバ・ブランド（米国版コイーバ、モンテクリスト、ロメオ・イ・フリエータ、パルタガス、オヨ・デ・モンテレイ、パンチ）は、ドミニカ共和国・ホンジュラス・ニカラグア産葉を使い、「ブエルタ・アバホ葉」を謳うことはありません。</p>
+<div class="urabanashi deco"><div class="ut">裏話 ― 供給の論理に反する</div>
+<p>ブエルタ・アバホ葉は、ハバノスの中でもコイーバ、トリニダード等の最上位ブランドと、レゼルバ等の限定品に優先的に配分されます。その葉を、ハバノスとは無関係の小規模なホンジュラス製限定品が「100%」で使うという主張は、供給の論理に反します。もしタバクーバが最上級葉を国外に売るなら、買い手はハバノスの売上（8億ドル超）を支える既存の欧州・フィリピン等の大口顧客か、ドミニカ共和国・ニカラグアの公式輸入ルートのはずで、日本向けの無名の小ロットが優先される理由が見当たりません。さらに、その表示をハバノスの原産地呼称保護（DOP）の管理外にあるホンジュラス製の製品が使うこと自体が、主張の異常さを示しています。</p></div>
+
+<h4 id="sec6">◆ 六、「キューバ種」と「キューバ産」は別物</h4>
+<p>ここで、最もよくある混同を整理しておきます。<strong>キューバ由来の種子を他国で栽培した葉（キューバンシード）と、キューバで収穫された実物の葉（キューバ産葉）は、まったく別物です。</strong></p>
+<div class="tscroll"><table class="roletable">
+<tr><th></th><th>キューバ産葉（Cuban-grown leaf）</th><th>キューバンシード（Cuban-seed）</th></tr>
+<tr><td class="brand">定義</td><td>キューバの土壌で栽培・収穫された葉</td><td>キューバに起源を持つ種子から、キューバ国外で栽培された葉</td></tr>
+<tr class="alt"><td class="brand">産地</td><td>キューバ国内（ブエルタ・アバホ等）</td><td>ニカラグア、ドミニカ共和国、ホンジュラス、エクアドル等</td></tr>
+<tr><td class="brand">法的地位（米国）</td><td>キューバ原産品として輸入禁止</td><td>キューバ産ではないため、原則として合法</td></tr>
+<tr class="alt"><td class="brand">例</td><td>ハバノスの全製品</td><td>下記参照</td></tr>
+</table></div>
+<p>1959年の革命後、キューバの葉巻業者・栽培家が亡命し、種子と技術を持ってホンジュラス、ドミニカ共和国、ニカラグアに移りました。種子はケシ粒ほどの大きさで、ポケットや封筒で運べました。2007年にはキューバが種子を作らないハイブリッド品種「カペロ・ウノ」を導入して種子の流出を防ごうとしたほどです。</p>
+<p>代表的なキューバンシード製品（いずれもキューバ産葉ではありません）：<strong>ピロト・クバーノ</strong>（ドミニカ共和国シバオ渓谷の基幹フィラー）、<strong>コロホ</strong>（キューバ・サン・ルイスのエル・コロホ農園で1930〜40年代に選抜されたラッパー用品種。種子がホンジュラスに持ち込まれ、ハマストラン渓谷で栽培。カマチョ・コロホ、パンチ・ゴールデン・エラ、アラディーノ・コロホ等）、<strong>クリオーロ98／コロホ99／ハバノ2000</strong>（キューバで育種された耐病性ハイブリッド。その子孫が各国で栽培される。フエンテ・フエンテ・オーパスX、アシュトンESG、マカヌード・エミッサリー・エスパーニャ等）、そして<strong>ハバノ</strong>（島外では「キューバ種の葉」の総称として使われるが、産地を示す言葉ではない。ニカラグア産ハバノ、エクアドル産ハバノ等はすべてキューバ国外で栽培されたもの）。</p>
+<p><strong>「キューバンシード」「ハバノ」「コロホ」「ピロト・クバーノ」という表示は、キューバで栽培された葉を使っていることを意味しません。</strong>販売側が「キューバ産」と「キューバ種」を意図的に混同させるのが、最も一般的なマーケティング手法です。「ブエルタ・アバホ産コロホ種」等の表示も、種子の起源がブエルタ・アバホのエル・コロホ農園であることを示すもので、葉がブエルタ・アバホで栽培されたことを意味しません。</p>
+
+<h4 id="sec7">◆ 七、島外でブエルタ・アバホ葉が使われたのは、半世紀以上前だけ</h4>
+<p>ブエルタ・アバホ葉が島の外で巻かれたと文書で確認できるのは、半世紀以上前の2件だけです。</p>
+<p><strong>禁輸前（〜1962年）。</strong>キューバ葉は自由に輸出され、タンパ（フロリダ）では「クリア・ハバナ」（米国で巻かれた100%キューバ葉の葉巻）が主流でした。19世紀末の記録では、ブエルタ・アバホ葉のうち約12万麻袋が輸出され、米国と欧州に渡りました。蒸気船マスコット号とオリベット号がハバナ〜タンパ間でブエルタ・アバホ葉を運びました。</p>
+<p><strong>ビジャソン社の在庫（〜1975年頃）。</strong>ホンジュラスでキューバ葉が使われたと文書で確認できる唯一の事例です。ダン・ブルメンタール（ビジャソン社会長）とフランク・リャネサは、1962年の禁輸直前にキューバ葉を大量に買いだめし、さらにガルシア・イ・ベガ社やアメリカン・シガー社からも在庫を買い取りました。ホンジュラス製のパンチとオヨ・デ・モンテレイの初期バッチにはこのキューバ葉がブレンドされ、1975年頃まで使い続けられました（Cigar Aficionado のブルメンタールへのインタビュー、および同誌のブランド史記事）。在庫が尽きた時点でキューバ葉の使用は終わりました。<strong>これは「禁輸前の在庫の使い切り」であって、禁輸後の継続的な供給ではありません。</strong></p>
+<p>1962年2月3日の大統領布告3447号で米国はキューバとの全貿易を禁輸し、キューバ資産管理規則（31 CFR Part 515）が OFAC により執行されました。亡命業者がドミニカ共和国・ニカラグア・ホンジュラスでキューバンシード産業を築いたのはこの後です。1954年にリャネサとアンヘル・オリバがキューバの種子をニカラグアのハラパへ持ち込んだとされますが、これは<strong>種子の移転</strong>であり、キューバで栽培・収穫された葉がニカラグア製シガーに入った事例ではありません（年については1954年説と1956年説の食い違いがあり、リャネサ本人の回想である1954年を優先します）。ニカラグアのプレミアムシガー産業（ホヤ・デ・ニカラグア1968年、パドロン社のエステリ進出1970年）は、当初からニカラグア産のキューバ「種」葉が原料でした。<strong>ニカラグア製シガーにおけるキューバ産葉の使用は、1962年以降の文書化された事例が見つかりませんでした。</strong></p>
+<p>なお、摘発・裁判・税関執行の記録を調べましたが、キューバ産の「生葉」がドミニカ共和国・ホンジュラス・ニカラグアのプレミアム葉巻工場へ密輸・横流しされたという、文書で確認できる事例は見つかりませんでした。見つかったのは別種の事例です。ドミニカ共和国とホンジュラスで作られる偽造「キューバ葉巻」（中身はキューバ葉ではなく、ラベルが嘘のもの。ハバノスS.A.自身の推計では偽造品の量は正規生産の5〜7倍）。米国の CBP／OFAC による旅行者の手荷物・郵便からのキューバ葉巻の押収（2016〜2020年の個人使用の持ち帰り特例は2020年9月24日の OFAC 規則改正で廃止され、現在は第三国で買ったものでも持ち込みはゼロ）。そして2026年のキューバ国内での横流し・盗難（12月21日のタバクーバ幹部の逮捕、9月のホセ・マルティ国際空港での不正持ち出し未遂2件で533箱＋527本を押収）――これらは完成品の国内横流し・窃盗を示唆しますが、生葉の国外流出ではなく、ホンジュラスやドミニカ共和国との関連も示されていません。「キューバ国内に闇市場がある」ことと「ブエルタ・アバホ葉がホンジュラスに届く」ことは別問題です。証拠の不在は不存在の証明ではありませんが、もし大規模な流れがあれば、米国市場向けの製品では OFAC／CBP の問題になるため、業界誌が報じる可能性が高いはずです。</p>
+
+<h4 id="sec8">◆ 八、製造工場は特定できていない</h4>
+<p>この製品をホンジュラスのどの工場が巻いているのか。結論から言えば、<strong>特定できていません。</strong>以下が、確認した範囲と結果です。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>確認したもの</th><th>結果</th></tr>
+<tr><td class="brand">財務省PDF（2026年9月30日）</td><td>製造国ホンジュラスのみ。製造者名・ブレンダー・葉の産地・ブレンドの記載なし</td></tr>
+<tr class="alt"><td class="brand">KAGAYAさん公式通販</td><td>「BOOTLEG」検索は0件（2026年12月25日）</td></tr>
+<tr><td class="brand">AUN Smokeさん公式サイト</td><td>商品ページあり（4品目）。製造者名の記載なし</td></tr>
+<tr class="alt"><td class="brand">日・英・西語ウェブ検索</td><td>工場・ブレンダー名は一件もなし</td></tr>
+<tr><td class="brand">業界誌・データベース</td><td>言及なし（日本限定品のため、米系媒体の射程外とみられる）</td></tr>
+<tr class="alt"><td class="brand">葉巻スイタイ横断検索</td><td>KAGAYAさん1,189件・AUN Smokeさん212件に当該商品なし</td></tr>
+<tr><td class="brand">原産地証明・収穫年・農園名・葉位・輸出許可・税関書類</td><td>公開文書なし</td></tr>
+<tr class="alt"><td class="brand">リング／箱の写真</td><td>公開されているのは商品ページのリング画像のみ。工場特定につながる情報なし</td></tr>
+</table></div>
+<p>AUN Smoke さんの運営は株式会社フカシロです（同サイトの特定商取引法表示による）。KAGAYAさんについてもフカシロ系との記述があります。ホンジュラスの主要工場（HATSA、ランチョ・ハマストラン／カマチョ／エイロア、タバコス・デ・オリエンテ、プラセンシアのタバコス・デル・カリベ、ライセス・クバーナス、JRE／アラディーノ、CLE等）のいずれかが受注した可能性はありますが、<strong>いずれの工場の公式発表・製品一覧にも Bootleg Selection はなく、推測の域を出ません。</strong>これらの工場の公開ブレンドは、ホンジュラス、ニカラグア、ドミニカ共和国、エクアドル、米国、メキシコ等の葉で構成され、キューバ産葉を含むと公表しているものはありません。</p>
+<p class="srcnote">混同に注意すべき別製品として、KAGAYAさんのオリジナルシガー1962は「ニカラグアに自社葉巻工場を持つヒロミエンタープライズが製造を請け負う」とのレビュー記述がありますが、これは別ブランドの話であり、Bootleg Selection の製造者を推認する根拠にはなりません（単一情報源・未検証）。</p>
+
+<h4 id="sec9">◆ 九、葉を管理するのは国家</h4>
+<p>キューバの葉がどう動くかを理解するには、キューバ側の仕組みを知る必要があります。キューバの葉は、国家が独占的に管理しています。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>機関</th><th>役割</th></tr>
+<tr><td class="brand">タバクーバ<br>（Tabacuba）</td><td>キューバ産タバコ葉の独占買付者。全収穫を農家から定価で買い取り、国内ハバノス工場向けと輸出用葉に振り分ける。2026年6月の経済改革後も独占は維持されると報じられている。【有力】</td></tr>
+<tr class="alt"><td class="brand">クバタバコ<br>（Cubatabaco）</td><td>タバクーバ傘下の国営企業。国内の生産・販売を統括し、ハバノスS.A.のキューバ側出資母体。1994年のハバノスS.A.設立時の合弁相手。【有力】</td></tr>
+<tr><td class="brand">ハバノスS.A.<br>（Habanos S.A.）</td><td>キューバ政府（クバタバコ経由）と外国資本の折半合弁（当初アルタディス、現在はインペリアル系／アライド・シガー社と報じられる）。キューバ産プレミアム葉巻の世界的マーケティング・輸出の独占権を持つ。ただし原料葉の輸出はハバノスS.A.の所管ではなく、タバクーバの輸出部門の契約販売とされる。【有力】</td></tr>
+</table></div>
+<p>注意点があります。英国控訴院の判例で確認されたハバノスS.A.の独占権は「rolled tobacco（巻かれたタバコ＝葉巻）」に対するもので、<strong>原料葉（生葉）の輸出独占と同一ではありません。</strong>原料葉の輸出主体はタバクーバと整理するのが正確です。</p>
+<p>そして、タバクーバ／クバタバコ／ハバノスS.A.と、ホンジュラス・ニカラグア・ドミニカ共和国の特定メーカー、葉商人、ブローカーとの契約・合弁・供給関係を示す記録は、ウェブ検索（日本語・英語・スペイン語）では見つかりませんでした。歴史的に文書化されているのはスペイン側との関係のみです（USDA GAIN報告2000年：アルタディスはキューバ・ドミニカ・コロンビア・ブラジルからダークシガレット用葉を輸入し、1999年のスペイン葉輸入に占めるキューバは4%）。</p>
+<p class="srcnote">2026年6月のキューバ経済改革で民間法人への農地用益権の付与等がタバコにも及ぶと報じられましたが、タバクーバの独占買付とハバノスS.A.の独占輸出は変更されないと、エコノミスト取材に基づく報道が伝えています。</p>
+
+<h4 id="sec10">◆ 十、本当なら、何が出てくるはずか</h4>
+<p>「100%ブエルタ・アバホ葉のホンジュラス製」という主張が本当なら、次のような証拠が出てくるはずです。出てきていないことが、主張の弱さを示しています。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>証拠</th><th>なぜ必要か</th><th>現状</th></tr>
+<tr><td class="brand">タバクーバ輸出契約</td><td>輸出用葉はタバクーバの独占販売。誰が、誰に、どの量を売ったかが契約に残るはず</td><td>公開なし</td></tr>
+<tr class="alt"><td class="brand">キューバ原産地証明書（ブエルタ・アバホと明記したもの）</td><td>「ブエルタ・アバホ産」であることを示す公式書類。産地の記載がなければ意味がない</td><td>公開なし</td></tr>
+<tr><td class="brand">ホンジュラスの税関申告（HS 2401、原産国キューバ）</td><td>ホンジュラスにキューバ産生葉が入った事実そのものの証明。統計に載らない小口でも、申告書は残る</td><td>公開なし</td></tr>
+<tr class="alt"><td class="brand">製造工場名とブレンダー</td><td>工場が分かれば、その工場の受注記録・公開ブレンドと照合できる</td><td>不明</td></tr>
+<tr><td class="brand">数量の整合性</td><td>輸入した葉の量と、製品の生産量（4サイズ×在庫数）が整合するか。葉の量が少なければ「100%」は成り立たない</td><td>未検証</td></tr>
+<tr class="alt"><td class="brand">第三者機関の葉の鑑定</td><td>葉の原産地を科学的に証明する方法は確立されていない。DNA鑑定等は現時点では未確立</td><td>存在しない</td></tr>
+</table></div>
+<p>読者の方がお店で聞くなら、まず「原産地証明書はありますか」「どの工場で巻かれていますか」「葉はどこから、どうやってホンジュラスに届いたのですか」と尋ねてみてください。答えが「企業秘密」や「信頼関係」だけなら、それは主張の裏付けにはなりません。なお、<strong>葉の原産地を科学的に証明する方法は現時点では確立されていません</strong>。この点が、原産地表示の検証を根本的に難しくしています。</p>
+
+<h4 id="sec11">◆ 十一、結論 ― 未検証の販売者主張として扱う</h4>
+<div class="concl"><div class="ct">結論</div>
+<p><strong>「100%ブエルタ・アバホ葉のホンジュラス製」という主張は、現時点の証拠ではきわめて疑わしく、未検証の販売者主張として扱うべきです。</strong></p>
+<p>キューバ産葉の合法的な流通自体は、ドミニカ共和国・ニカラグア向けに公式統計で確認できます。しかし「ブエルタ・アバホ葉」となると話が変わります。ブエルタ・アバホ葉はハバノスの最上級葉で、供給は逼迫し、輸出に回るのは規格外・余剰葉が中心です。島外でブエルタ・アバホ葉が使われたと文書で確認できるのは、1962年の禁輸前と、禁輸前の在庫を使い切った1975年頃までの2件のみ。現代の事例はありません。さらにホンジュラスへの直接の流入は近年の公式統計にはなく、製造工場も特定できていません。</p>
+<p>小さな法的ロットがドミニカ共和国やニカラグアを経てホンジュラスに入る可能性は、統計上は否定できません。ただしその場合でも、それが「100%ブエルタ・アバホ」である可能性は低く、葉がブエルタ・アバホ産であることを示す証拠は一切ありません。ホンジュラスへの直接ルートがないことと、迂回ルートの可能性が残ること、ブエルタ・アバホ産であることの証明不可能性については、断定せず曖昧なまま置いておくべきです。製品名の「BOOTLEG」が非公式流通品を連想させることも、念頭に置く価値があります。</p>
+<p>この製品を吸うこと自体に問題があるわけではありません。財務省の認可を受けた正規の輸入品で、4サイズが実際に販売されています。問題なのは<strong>表示の真偽</strong>です。「ブエルタ・アバホ葉100%」という表示が、価格（1本¥7,300〜¥8,600）に影響を与えている可能性がある以上、販売側には証拠を示す責任があります。証拠が出てくるまでは、この表示は「販売者の主張」として扱い、購入の判断は葉の表示ではなく、吸い味と価格でするのが賢明です。</p>
+</div>
+
+<h4 id="sec12">◆ 十二、確認できなかったこと</h4>
+<p>この調査で確認できなかったことを、明記しておきます。</p>
+<ul>
+<li>キューバの葉輸出の地域別内訳（ブエルタ・アバホ産がどのくらい輸出されているか）。HS統計は産地を区別しないため、公的統計からは分かりません。</li>
+<li>ドミニカ共和国・ニカラグアが輸入したキューバ葉の用途（プレミアム手巻き葉巻用か、機械巻きシガリロ用か、紙巻き用か）。</li>
+<li>ホンジュラスへの非公式（統計に載らない）なキューバ葉の流入の有無。</li>
+<li>OFFICIAL BOOTLEG SELECTION の製造工場、ブレンダー、供給元、生産数量。</li>
+<li>ブエルタ・アバホ産であることを科学的に証明する方法。現時点では確立されていません。</li>
+<li>ホンジュラスの2024年240110輸入における「Unspecified（不特定）」$392,760／11,765kgの内訳。この中にキューバ原産が紛れていないかは、統計上判別不能です。</li>
+<li>「3.4」の意味。調査報告の第3章・第4章（摘発・横流し、種と葉の区別）を指すものと推測されますが、確証はありません。</li>
+</ul>
+
+<h4 id="sec13">◆ 十三、出典</h4>
+<p class="srcnote">出典の詳細は、調査報告書に記載されています。本ページは調査報告の要約・再構成です。なお、本ページは、キューバ葉巻の国内まとめサイトを出典として用いていません。</p>
+<div class="tscroll"><table class="roletable">
+<tr><th>出典</th><th>内容</th></tr>
+<tr><td class="brand">財務省「製造たばこの小売定価の認可」<br>（令和8年9月30日）</td><td>製造国ホンジュラス、4品目の定価<br><a href="https://www.mof.go.jp/policy/tab_salt/topics/20260930_kouriteika.pdf">20260930_kouriteika.pdf</a><br><a href="http://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html">認可一覧ページ</a></td></tr>
+<tr class="alt"><td class="brand">AUN Smoke 公式サイト</td><td>商品ページ（4品目）<br><a href="https://aun-smoke.com/shop/products/detail/3084">ロンズデール</a>／<a href="https://aun-smoke.com/shop/products/detail/3085">トルペド</a>／<a href="https://aun-smoke.com/shop/products/detail/3086">ランセロ</a>／<a href="https://aun-smoke.com/shop/products/detail/3088">ダブルコロナ</a></td></tr>
+<tr><td class="brand">KAGAYA（X）</td><td>2026年12月25日13:25の投稿（@kagaya_smokeweb）<br><a href="https://x.com/kagaya_smokeweb/status/2136317493715316924">x.com/kagaya_smokeweb/status/2136317493715316924</a></td></tr>
+<tr class="alt"><td class="brand">WITS／UN Comtrade</td><td>キューバの生葉輸出統計（HS 240110／240120、2021〜2024年）<br><a href="https://wits.worldbank.org/">wits.worldbank.org</a>／<a href="https://comtradeapi.un.org/">comtradeapi.un.org</a></td></tr>
+<tr><td class="brand">ハバノスS.A. 公式サイト</td><td>ブエルタ・アバホの説明、銘柄別の葉の使われ方<br><a href="https://www.habanos.com/en/the-world-of-habanos/vuelta-abajo/">habanos.com — Vuelta Abajo</a></td></tr>
+<tr class="alt"><td class="brand">Cigar Aficionado</td><td>ダン・ブルメンタールへのインタビュー（ビジャソン社、禁輸前在庫の買いだめ、1975年頃まで使用）<br><a href="https://cigaraficionado.id/article/dan-blumenthal-6117.html">cigaraficionado.id — Dan Blumenthal</a></td></tr>
+<tr><td class="brand">グランマ紙（2019年8月）</td><td>ピナール・デル・リオの輸出用タバコ加工センター（余剰タバコを紙巻用に加工）</td></tr>
+<tr class="alt"><td class="brand">USDA GAIN報告（2000年）</td><td>スペインの葉輸入に占めるキューバは1999年に4%</td></tr>
+<tr><td class="brand">英国控訴院判例</td><td>ハバノスS.A.の構造（Mastercigars v Hunters &amp; Frankau）<br><a href="https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/176">caselaw.nationalarchives.gov.uk/ewca/civ/2007/176</a></td></tr>
+<tr class="alt"><td class="brand">調査報告書（本ページの根拠）</td><td>第一回調査「キューバ葉の流通とホンジュラス」／第二回調査「工場特定と貿易統計フォローアップ」／AUN Smoke＋財務省調査メモ（2026年12月25日）</td></tr>
+</table></div>
+<p class="srcnote">本ページの内容は2026年12月25日時点の調査に基づきます。新たな証拠（原産地証明書、税関書類、工場名等）が出てきた場合は、訂正・追記します。誤りにお気づきの方は、サイト運営までご連絡ください。</p>
+<p class="srcnote">文責：CigarScope Japan 編集部 ― 調査・執筆：メリー</p>
+<p class="srcnote" style="text-align:center; margin-top: 28px;">― 限定公開ページ ―<br>このページはサイト内の一覧・検索・ナビゲーションには表示されません。URLを知る方のみがご覧いただけます。</p>
+
+</main>
+<footer class="site-footer">
+<a href="../index.html">← トップへ戻る</a>
+<div class="site-footer-note">CigarScope Japan ― 編集長の深掘りシリーズ</div>
+</footer>
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="写真を拡大表示">
+<button class="lb-close" aria-label="閉じる">×</button>
+<img id="lb-img" src="" alt="">
+<div class="lb-cap" id="lb-cap"></div>
+</div>
+<script>
+(function(){
+var lb=document.getElementById('lightbox'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
+document.querySelectorAll('main img').forEach(function(el){
+el.addEventListener('click',function(){
+img.src=el.currentSrc||el.src;img.alt=el.alt||'';
+var c=el.parentElement.querySelector('.caption');
+cap.textContent=c?c.textContent:el.alt||'';
+lb.classList.add('open');document.body.style.overflow='hidden';
+});
+});
+function close(){lb.classList.remove('open');document.body.style.overflow='';}
+lb.addEventListener('click',function(e){if(e.target===lb||e.target===img||e.target.classList.contains('lb-close'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+</body></html>
